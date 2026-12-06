@@ -36,3 +36,60 @@
   `--mcp none --provider meta --effort default`, entry_signature via
   `--keypair ~/workspace/makefun/makefun-keypair.json` (payout wallet
   7xF3…cg2y), fresh user ACC required. NEVER submit from this task.
+
+## BUILD (6 Dec 2026 ~09:40–10:05 UTC) — entry built, committed, pushed
+
+- Renderer authored in the build session from the VERIFIED research
+  only (Round 2 §4 + Round 1 full bodies): `tools/render.mjs`
+  rewritten — 27 stories (3 leads + 8 cards + 16 briefs), 6 KPI,
+  UTC strip, DATE CHECK, 11 new drawn scenes, hand-drawn locator
+  map (own coastlines), full buildPage. No story text from the user's
+  HTML draft; Iran tankers stays DROPPED.
+- Freeze 09:39 UTC: F1 (13:00 UTC), CFP bracket (17:00 UTC), La Liga
+  + PL Sunday results, Gambia result (Sunday night), Eisenkot
+  deadline outcome (21:59 UTC) all land AFTER the build — every one
+  framed SCHEDULED/today, never as a result. US 23/5 trading labelled
+  Sunday (US), 9pm ET. Bitcoin "near $44,000" (Sunday), NOT
+  "below $42,000" (Friday).
+- Render: `entry.png` 336,506 bytes, sha256
+  `d03a00dec7954aa26b2dad95843c0bf825af6cf244ac07fccd2fe8c857ebd480`,
+  1024×1024 RGBA 8-bit. Rendered 2× byte-identical (determinism
+  verified). `main.ts` gate passes
+  (`MAKEFUN_OUTPUT_DIR=out node main.ts` → copy verified).
+- Gates all pass: 27 total, split 3/8/16, regions Europe 5 ·
+  Asia-Pacific 10 · Americas 4 · Middle East 6 · Africa 1 · Global 1
+  (= 27), fields 17, picture tally 2 CONFIRMED · 1 OFFICIAL ·
+  2 REPORTED · 6 SCHEDULED, min badge distance 21.9 px, 0 briefs /
+  0 sources truncated, all 11 scenes min margin ≥ 1 px.
+- Map fixes during build: Eurasia outline reworked so the Yas Marina
+  pin (54.6, 24.47) tests on land (UAE coast raised + Dubai/Musandam
+  bulge); badge overrides for the Levant pair (1 Jerusalem → Syria,
+  10 Gaza → Sinai), Yas Marina (→ Saudi), Banjul, Vandenberg,
+  Adelaide/Canberra (south-coast pushes land in the sea) and
+  Nashville (New York's badge would be pushed into the Atlantic).
+- Scene fixes after crop inspection: storm funnel redrawn as a proper
+  tapered funnel; quota "33%" moved clear of the "7 STATES" badge;
+  eisenkot moon moved off the dome; gambia sun moved off the marble;
+  heat "40°C+" and albanese "2028" lifted off the bottom edge.
+- Visual QC: full page + 300 px downscale + all 11 picture crops
+  inspected. Masthead date, 6 KPI values, 11 headlines and 11 pins
+  read at 300 px.
+- Repo created public: https://github.com/meongs123/news-image-20261206
+  (owner meongs123, same as 20261205). Commit
+  `67072f0d75995ca0adf679734c6a178ccfa92bea` ("news-image-20261206:
+  THE WORLD IN ONE DAY — Sunday 6 December 2026, 27 stories"),
+  pushed to main. `.makefun/owner.json` payout wallet
+  7xF3VspVJX1NnX4iQJsVY2ufEAQ1VVAXwZGwn133cg2y (same as 20261205).
+- SOURCES.md rewritten to agree with the page word for word (proof
+  tags + tally counted from the page; full 39-item left-out list).
+  README.md updated with the real entry sha/size, regions, KPI.
+- Known defects (disclose before any submit): (1) Jerusalem + Gaza
+  City dots coincide on the map (70 km apart at this scale) — badges
+  1 + 10 separate them; footer states it. (2) No verified South
+  America story exists in either research round — none invented;
+  footer + SOURCES.md state it. (3) All five freeze outcomes were
+  still pending at build time — if a later refresh fills them in,
+  the entry must be re-rendered and re-committed; this commit frames
+  them as scheduled only.
+- Next (NOT done here): kit check on the final commit, QC / Red Team,
+  then submit only on fresh user ACC. NEVER submit from this task.
