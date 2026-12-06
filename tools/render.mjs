@@ -347,7 +347,7 @@ function sceneInner(key, x, y, w, h, disc = null) {
         + R(8, 26, 12, 22, "#2c3e5c") + R(24, 18, 12, 30, "#35486b") + R(40, 30, 10, 18, "#2c3e5c")
         + R(27, 22, 3, 3, "#f5c542") + R(33, 22, 3, 3, "#f5c542") + R(27, 30, 3, 3, "#f5c542")
         + R(62, 26, 10, 22, "#2c3e5c") + R(76, 20, 12, 28, "#35486b") + R(79, 24, 3, 3, "#f5c542")
-        + L(56, 44, 66, 34, "#2e7d32", 2) + L(66, 34, 76, 38, "#2e7d32", 2) + L(76, 38, 88, 24, "#2e7d32", 2)
+        + L(76, 36, 88, 24, "#2e7d32", 2)
         + P([[88, 24], [82, 24], [88, 30]], "#2e7d32")
         + R(0, 48, 100, 14, "#0f1626")
         + T(56, 56, 8, "#f5efe8", "23/5");
@@ -411,8 +411,7 @@ function sceneInner(key, x, y, w, h, disc = null) {
         + R(48, 42, 3, 6, "#8a6f45") + R(58, 42, 3, 6, "#8a6f45") + R(68, 42, 3, 6, "#8a6f45")
         + L(50, 30, 50, 12, "#333", 1.2) + P([[50, 12], [62, 15], [50, 18]], "#c0392b")
         + P([[50, 18], [62, 21], [50, 24]], "#1565c0")
-        + R(44, 50, 12, 6, "#8b5a2b") + R(46, 46, 8, 4, "#5b3a1a")
-        + T(68, 52, 7, "#f5efe8", "2028");
+        + R(44, 50, 12, 6, "#8b5a2b") + R(46, 46, 8, 4, "#5b3a1a");
       break;
     case "oneweb": // Falcon 9 on the pad: rocket, flame, smoke, ocean
       inner = BG("#dcebf5")
@@ -939,10 +938,11 @@ function buildPage() {
   let rx2 = MAP.x;
   order.forEach((r) => {
     const bw = (regions[r] || 0) * 3;
+    const cw = measureStr(String(regions[r] || 0), S.kpiL);
     out.push(text(rx2, 938, short[r], S.kpiL, BODY));
     out.push(`<rect x="${rx2 + 26}" y="930" width="${bw}" height="7" fill="${NAVY}"/>`);
     out.push(text(rx2 + 26 + bw + 4, 938, String(regions[r] || 0), S.kpiL, BODY));
-    rx2 += 70;
+    rx2 += 26 + bw + 4 + cw + 12;
   });
   // ---- briefs (688-946): 2 columns x 8 rows, 11px, max 2 lines each
   out.push(text(452, 700, "ALSO ON SUNDAY 6 DECEMBER — 16 MORE", S.mapH, NAVY));

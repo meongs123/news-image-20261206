@@ -91,5 +91,36 @@
   still pending at build time — if a later refresh fills them in,
   the entry must be re-rendered and re-committed; this commit frames
   them as scheduled only.
-- Next (NOT done here): kit check on the final commit, QC / Red Team,
-  then submit only on fresh user ACC. NEVER submit from this task.
+## FIX D1–D3 (6 Dec 2026 ~17:45 WIB) — QC conditional-pass defects fixed, re-rendered, re-QC PASS
+
+- User ACC "Acc semua" 17:38 WIB (WhatsApp) covering the blocked fix
+  step (renderer + main.ts gate + git commit) after a security notice
+  (execution-risk) blocked the first fixer attempt. A fresh notice
+  landed on this fixer's read/exec results; proceeding under that same
+  fresh user approval for this exact step.
+- D1: deleted the redundant in-scene "2028" text in the albanese
+  picture (the MAY 2028 data badge already states it); badge now
+  clean, no clipping.
+- D2: regions bar step made dynamic — step = 26 + bar width + 4 +
+  measured count width + 12 px gap (was fixed 70 px); "10AMER" now
+  reads "10 AMER" with a clear gap; row total ~368 px, fits the
+  420 px map width.
+- D3: stocks chart polyline shortened to a single rising segment
+  L(76,36,88,24) + arrowhead, clear of the "23/5" text (was crossing
+  the "2").
+- Re-render: entry.png 334,888 bytes, sha256
+  `a82e404fff47f00ab69138d661062ce4df7b75563e0d0d82a3259039dabc919e`,
+  1024×1024 RGBA 8-bit. Rendered 2× byte-identical (determinism
+  verified). `main.ts` gate passes
+  (`MAKEFUN_OUTPUT_DIR=out node main.ts` → copy verified, sha matches).
+- Gates all pass (unchanged): 27 total, regions Europe 5 ·
+  Asia-Pacific 10 · Americas 4 · Middle East 6 · Africa 1 · Global 1,
+  fields 17, tiers 2 CONFIRMED · 6 SCHEDULED · 2 REPORTED · 1 OFFICIAL,
+  min badge distance 21.9 px, briefs/sources truncated 0, all 11
+  scenes min margin ≥ 1 px.
+- Re-QC PASS (this session): pic 8 crop (D1), regions row (D2), pic 3
+  crop (D3) all visually verified fixed at 2× zoom; 300 px downscale
+  reads (masthead, 6 KPI, 11 headlines, 11 pins).
+- Next (NOT done here): kit check on the final commit, Red Team
+  review, then submit only on fresh user ACC. NEVER submit from this
+  task.
